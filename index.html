@@ -84,7 +84,6 @@
             scroll-behavior: smooth;
         }
         
-        /* Hide scrollbar for horizontal galleries */
         .scrollbar-hide {
             -ms-overflow-style: none;
             scrollbar-width: none;
@@ -96,7 +95,6 @@
     </style>
 </head>
 <body class="text-white smooth-scroll">
-    <!-- Navigation -->
     <nav class="fixed top-0 left-0 right-0 z-50 bg-opacity-90 backdrop-blur-md bg-[#0a1628] border-b border-white/10">
         <div class="container mx-auto px-4 py-4 flex justify-between items-center">
             <div class="text-2xl font-bold gradient-text">Lights Out</div>
@@ -108,7 +106,6 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
     <section class="pt-32 pb-20 px-4">
         <div class="container mx-auto text-center">
             <div class="inline-block mb-6 p-4 rounded-3xl bg-gradient-to-br from-orange-500/20 to-red-500/20 backdrop-blur-sm">
@@ -133,7 +130,6 @@
         </div>
     </section>
 
-    <!-- Features Section -->
     <section id="features" class="py-20 px-4">
         <div class="container mx-auto">
             <h2 class="text-4xl md:text-5xl font-bold text-center mb-4">
@@ -142,7 +138,6 @@
             <p class="text-center text-gray-400 mb-16 text-lg">Everything you need to track Formula 1</p>
             
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Race Information -->
                 <div class="card p-6 rounded-2xl">
                     <div class="feature-icon w-14 h-14 rounded-xl flex items-center justify-center mb-4">
                         <i class="fas fa-calendar-check text-2xl text-white"></i>
@@ -156,7 +151,6 @@
                     </ul>
                 </div>
 
-                <!-- Championship Standings -->
                 <div class="card p-6 rounded-2xl">
                     <div class="feature-icon w-14 h-14 rounded-xl flex items-center justify-center mb-4">
                         <i class="fas fa-trophy text-2xl text-white"></i>
@@ -170,7 +164,6 @@
                     </ul>
                 </div>
 
-                <!-- Points Tracking -->
                 <div class="card p-6 rounded-2xl">
                     <div class="feature-icon w-14 h-14 rounded-xl flex items-center justify-center mb-4">
                         <i class="fas fa-chart-line text-2xl text-white"></i>
@@ -184,7 +177,6 @@
                     </ul>
                 </div>
 
-                <!-- Qualifying Analysis -->
                 <div class="card p-6 rounded-2xl">
                     <div class="feature-icon w-14 h-14 rounded-xl flex items-center justify-center mb-4">
                         <i class="fas fa-stopwatch text-2xl text-white"></i>
@@ -198,7 +190,6 @@
                     </ul>
                 </div>
 
-                <!-- Driver Comparisons -->
                 <div class="card p-6 rounded-2xl">
                     <div class="feature-icon w-14 h-14 rounded-xl flex items-center justify-center mb-4">
                         <i class="fas fa-users text-2xl text-white"></i>
@@ -212,7 +203,6 @@
                     </ul>
                 </div>
 
-                <!-- Visual Features -->
                 <div class="card p-6 rounded-2xl">
                     <div class="feature-icon w-14 h-14 rounded-xl flex items-center justify-center mb-4">
                         <i class="fas fa-palette text-2xl text-white"></i>
@@ -227,7 +217,6 @@
                 </div>
             </div>
 
-            <!-- Widget Sizes -->
             <div class="mt-16 text-center">
                 <div class="inline-block card p-8 rounded-2xl">
                     <p class="text-gray-400 mb-4">Most widgets available in</p>
@@ -254,7 +243,6 @@
         </div>
     </section>
 
-    <!-- Screenshots Section -->
     <section id="screenshots" class="py-20 px-4 bg-black/20">
         <div class="container mx-auto">
             <h2 class="text-4xl md:text-5xl font-bold text-center mb-4">
@@ -262,7 +250,6 @@
             </h2>
             <p class="text-center text-gray-400 mb-16 text-lg">Beautiful widgets on iPhone and iPad</p>
             
-            <!-- iPhone Screenshots -->
             <div class="mb-12">
                 <h3 class="text-2xl font-bold text-center mb-8 text-gray-300 flex items-center justify-center gap-2">
                     <i class="fas fa-mobile-alt"></i> iPhone
@@ -304,7 +291,6 @@
                 </div>
             </div>
 
-            <!-- iPad Screenshots -->
             <div>
                 <h3 class="text-2xl font-bold text-center mb-8 text-gray-300 flex items-center justify-center gap-2">
                     <i class="fas fa-tablet-alt"></i> iPad
@@ -330,7 +316,6 @@
         </div>
     </section>
 
-    <!-- Support & Contact Section -->
     <section id="support" class="py-20 px-4">
         <div class="container mx-auto max-w-4xl">
             <h2 class="text-4xl md:text-5xl font-bold text-center mb-4">
@@ -338,7 +323,6 @@
             </h2>
             <p class="text-center text-gray-400 mb-16 text-lg">We're here to help</p>
 
-            <!-- Contact Card -->
             <div class="card p-8 rounded-2xl mb-12 text-center">
                 <i class="fas fa-envelope text-5xl text-orange-400 mb-4"></i>
                 <h3 class="text-2xl font-bold mb-4">Get In Touch</h3>
@@ -349,7 +333,6 @@
                 </a>
             </div>
 
-            <!-- FAQ Section -->
             <div class="card p-8 rounded-2xl">
                 <h3 class="text-2xl font-bold mb-6 flex items-center gap-2">
                     <i class="fas fa-question-circle text-orange-400"></i>
@@ -357,7 +340,6 @@
                 </h3>
                 
                 <div class="space-y-4">
-                    <!-- FAQ Item 1 -->
                     <div class="faq-item pb-4">
                         <button class="faq-question w-full text-left flex justify-between items-center py-2 font-semibold hover:text-orange-400 transition" onclick="toggleFAQ(this)">
                             <span>How do I add widgets to my Home Screen?</span>
@@ -368,7 +350,6 @@
                         </div>
                     </div>
 
-                    <!-- FAQ Item 2 -->
                     <div class="faq-item pb-4">
                         <button class="faq-question w-full text-left flex justify-between items-center py-2 font-semibold hover:text-orange-400 transition" onclick="toggleFAQ(this)">
                             <span>Why isn't my widget updating?</span>
@@ -379,7 +360,6 @@
                         </div>
                     </div>
 
-                    <!-- FAQ Item 3 -->
                     <div class="faq-item pb-4">
                         <button class="faq-question w-full text-left flex justify-between items-center py-2 font-semibold hover:text-orange-400 transition" onclick="toggleFAQ(this)">
                             <span>Where does the data come from?</span>
@@ -390,7 +370,6 @@
                         </div>
                     </div>
 
-                    <!-- FAQ Item 4 -->
                     <div class="faq-item pb-4">
                         <button class="faq-question w-full text-left flex justify-between items-center py-2 font-semibold hover:text-orange-400 transition" onclick="toggleFAQ(this)">
                             <span>Can I customize widget colors and themes?</span>
@@ -401,7 +380,6 @@
                         </div>
                     </div>
 
-                    <!-- FAQ Item 5 -->
                     <div class="faq-item pb-4">
                         <button class="faq-question w-full text-left flex justify-between items-center py-2 font-semibold hover:text-orange-400 transition" onclick="toggleFAQ(this)">
                             <span>How do I request a new feature?</span>
@@ -412,7 +390,6 @@
                         </div>
                     </div>
 
-                    <!-- FAQ Item 6 -->
                     <div class="faq-item pb-4">
                         <button class="faq-question w-full text-left flex justify-between items-center py-2 font-semibold hover:text-orange-400 transition" onclick="toggleFAQ(this)">
                             <span>Is Lights Out available on Android?</span>
@@ -427,7 +404,6 @@
         </div>
     </section>
 
-    <!-- Legal Disclaimer Section -->
     <section class="py-20 px-4 bg-black/30">
         <div class="container mx-auto max-w-4xl">
             <h2 class="text-2xl font-bold mb-6 text-center text-gray-300">Legal Disclaimer</h2>
@@ -445,7 +421,6 @@
         </div>
     </section>
 
-    <!-- Footer -->
     <footer class="py-12 px-4 border-t border-white/10">
         <div class="container mx-auto text-center">
             <div class="mb-6">
@@ -466,30 +441,25 @@
         </div>
     </footer>
 
-    <!-- Scroll to Top Button -->
     <button onclick="scrollToTop()" id="scrollTopBtn" class="fixed bottom-8 right-8 bg-gradient-to-br from-orange-500 to-red-500 text-white w-12 h-12 rounded-full shadow-lg hover:shadow-xl transition-all opacity-0 pointer-events-none">
         <i class="fas fa-arrow-up"></i>
     </button>
 
     <script>
-        // FAQ Toggle
         function toggleFAQ(button) {
             const answer = button.nextElementSibling;
             const icon = button.querySelector('i');
             const isActive = answer.classList.contains('active');
             
-            // Close all FAQs
             document.querySelectorAll('.faq-answer').forEach(a => a.classList.remove('active'));
             document.querySelectorAll('.faq-question i').forEach(i => i.classList.remove('rotate-180'));
             
-            // Open clicked FAQ if it wasn't active
             if (!isActive) {
                 answer.classList.add('active');
                 icon.classList.add('rotate-180');
             }
         }
 
-        // Smooth scroll
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
@@ -500,7 +470,6 @@
             });
         });
 
-        // Scroll to top button
         function scrollToTop() {
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
@@ -516,7 +485,6 @@
             }
         });
 
-        // Add animation on scroll
         const observerOptions = {
             threshold: 0.1,
             rootMargin: '0px 0px -50px 0px'
